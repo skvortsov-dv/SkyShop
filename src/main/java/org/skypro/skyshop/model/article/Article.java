@@ -20,13 +20,13 @@ public class Article implements Searchable {
 
     @Override
     @JsonIgnore
-    public String getStringRepresentation() {
+    public String getSearchTerm() {
         return toString();
     }
 
     @Override
     @JsonIgnore
-    public String getType() {
+    public String getContentType() {
         return "ARTICLE";
     }
 

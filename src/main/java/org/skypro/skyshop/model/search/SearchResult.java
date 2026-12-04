@@ -24,6 +24,6 @@ public class SearchResult {
     }
 
     public static SearchResult fromSearchable(Searchable searchable) {
-        return new SearchResult(searchable.getId().toString(), searchable.getName(), searchable.getType());
+        return new SearchResult(searchable.getId().toString(), searchable.getName(), searchable.getContentType());
     }
 }
