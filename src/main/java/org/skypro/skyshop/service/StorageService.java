@@ -35,6 +35,16 @@ public class StorageService {
         products.put(product4.getId(),product4);
         products.put(product5.getId(),product5);
 
+        Article article1 = new Article(UUID.randomUUID(), "Магазин", "магазин новогодних товаров");
+        Article article2 = new Article(UUID.randomUUID(), "Магазин", "магазин строительных товаров");
+        Article article3 = new Article(UUID.randomUUID(), "Магазин", "магазин хозяйственных товаров");
+        Article article4 = new Article(UUID.randomUUID(), "Магазин", "магазин электрических товаров");
+
+        articles.put(article1.getId(), article1);
+        articles.put(article2.getId(), article2);
+        articles.put(article3.getId(), article3);
+        articles.put(article4.getId(), article4);
+
     }
 
     public Collection<Product> getAllProducts() {

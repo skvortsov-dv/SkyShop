@@ -19,7 +19,7 @@ public class SearchService {
     public Collection<SearchResult> search  (String pattern) {
         Collection<Searchable> searchables = storageService.getAllSearchables();
 
-        Collection <SearchResult> result =  searchables.stream().filter(searchable -> searchable.getStringRepresentation().contains(pattern)).map (searchable -> SearchResult.fromSearchable(searchable)).collect(Collectors.toList());
+        Collection <SearchResult> result =  searchables.stream().filter(searchable -> searchable.getSearchTerm().contains(pattern)).map (searchable -> SearchResult.fromSearchable(searchable)).collect(Collectors.toList());
 
         return result;
     }

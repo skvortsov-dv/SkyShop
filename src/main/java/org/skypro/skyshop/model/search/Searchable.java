@@ -3,11 +3,11 @@ package org.skypro.skyshop.model.search;
 import java.util.UUID;
 
 public interface Searchable {
-    default String getStringRepresentation() {
-        return getName() + " - " + getType();
+    default String getSearchTerm() {
+        return getName() + " - " + getContentType();
     }
 
-    String getType();
+    String getContentType();
 
     String getName();
 
